@@ -1,0 +1,6 @@
+{
+  "name": "Job Search Portal",
+  "description": "Search and filter live job listings from LinkedIn and other posting sites without logging in, using live web grounding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
